@@ -1,0 +1,26 @@
+{
+  "screen_name": "Популярные треки",
+  "tracks": [
+    {
+      "id": "1",
+      "title": "Starboy",
+      "artist": "The Weeknd",
+      "image_url": "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=200",
+      "rating": 4.9
+    },
+    {
+      "id": "2",
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=200",
+      "rating": 4.8
+    },
+    {
+      "id": "3",
+      "title": "F*ck your Ethnicity",
+      "artist": "Kendrick Lamar",
+      "image_url": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200",
+      "rating": 5.0
+    }
+  ]
+}
