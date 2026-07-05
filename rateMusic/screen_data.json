@@ -1,7 +1,12 @@
 {
-  "screen_name": "Популярные треки",
-  "tracks": [
+  "screen_name": "Главная Музыка",
+  "components": [
     {
+      "type": "header",
+      "title": "Хиты недели"
+    },
+    {
+      "type": "trackRow",
       "id": "1",
       "title": "Starboy",
       "artist": "The Weeknd",
@@ -9,6 +14,7 @@
       "rating": 4.9
     },
     {
+      "type": "trackRow",
       "id": "2",
       "title": "Blinding Lights",
       "artist": "The Weeknd",
@@ -16,6 +22,11 @@
       "rating": 4.8
     },
     {
+      "type": "header",
+      "title": "Легенды рэпа"
+    },
+    {
+      "type": "trackRow",
       "id": "3",
       "title": "F*ck your Ethnicity",
       "artist": "Kendrick Lamar",
